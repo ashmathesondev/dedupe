@@ -86,3 +86,7 @@ Duplicate: E:\work\personal\photodedupe\test_data\subdir1\image1_copy.jpg
 Original in root: E:\work\personal\photodedupe\test_data\image1.jpg
 --------------------
 ```
+
+## Contact
+
+ash.matheson.dev@gmail.com
